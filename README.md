@@ -7,6 +7,10 @@
 
 See [ESTATE_STATUS.md](ESTATE_STATUS.md) for the exact readiness definition.
 
+## Explore Project Atlas
+
+[Virtual instruments and laboratory experiments](https://randosy.github.io/project-atlas/atlas/instruments/) — related public exhibits, educational resources and research context. Visit the [Project Atlas homepage](https://randosy.github.io/project-atlas/atlas/) to explore the full open archive.
+
 ## Start here
 
 If you want to run something rather than study the history:
